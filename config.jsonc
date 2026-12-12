@@ -6,11 +6,11 @@
     // Choose the order of the modules
     "modules-left": ["ext/workspaces", "ext/mode"], //, "custom/spotify"
     "modules-center": ["clock"],
-    "modules-right": ["cpu", "memory", "battery", "network", "pulseaudio", "tray"],
+    "modules-right": ["cpu","temperature", "memory", "battery", "network", "pulseaudio", "tray"],
     "ext/workspaces": {
        // "disable-scroll": true,
        // "all-outputs": false,
-        "format": "{name} {icon}",
+        "format": "{icon}",
         "format-icons": {
             "1": "",
             "2": "",
@@ -22,6 +22,13 @@
             "default": ""
         }
     },
+     "temperature": {
+	// "thermal-zone": 2,
+	// "hwmon-path": ["/sys/class/hwmon/hwmon2/temp1_input", "/sys/class/thermal/thermal_zone0/temp"],
+	"critical-threshold": 85,
+	"format-critical": " {temperatureC}°C",
+	"format": " {temperatureC}°C"
+	},
     "tray": {
         // "icon-size": 21,
         "spacing": 10,
@@ -60,7 +67,7 @@
     "pulseaudio": {
         //"scroll-step": 1,
         "format": "{volume}% {icon}",
-        "format-bluetooth": "{volume}% {icon}",
+        "format-bluetooth": "{volume}% ",
         "format-muted": "",
         "format-icons": {
             "headphones": "",
