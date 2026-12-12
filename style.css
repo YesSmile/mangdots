@@ -7,8 +7,8 @@
 }
 
 window#waybar {
-    background: transparent;
-    color: white;
+    background: rgba(0, 36, 139, 1);
+    color: rgb(228, 226, 238);
 }
 
 #window {
@@ -92,9 +92,6 @@ window#waybar {
 #pulseaudio.muted {
 }
 
-#custom-spotify {
-    color: rgb(102, 220, 105);
-}
 
 #tray {
 }
